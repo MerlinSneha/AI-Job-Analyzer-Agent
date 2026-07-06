@@ -1,34 +1,86 @@
 # 💼 AI Job Analyzer Agent (Exercise 1)
 
-An automated, AI-powered HR audit agent built with **Streamlit** and the **Cohere LLM API (v2)**. This tool extracts raw text from uploaded resumes (PDF/DOCX), processes the metadata layout, evaluates professional standards, and delivers a dynamic, color-coded readiness score alongside structural feedback.
+AI Job Analyzer Agent is a Streamlit app that audits resumes for structure and impact using a large language model (Cohere). It extracts text from PDF/DOCX files, evaluates key sections, and generates a readiness score plus actionable feedback for candidates and HR teams.[page:1]
 
 ---
 
-## 🚀 Key Features
-* **Multi-Format Extraction:** Seamlessly parses text data from both `.pdf` and `.docx` professional formats.
-* **Intelligent Resume Auditing:** Utilizes advanced LLMs to audit structural gaps, missing metrics, and layout inconsistencies.
-* **Interactive Dashboard UI:** Implements custom color-coded status banners, dynamic metric counters (`st.metric`), and clean drop-down expanders.
-* **Secure Architecture:** Built with isolated environment variable controls using Streamlit's hidden token mapping to prevent API key exposure.
-* **One-Click Export:** Instantly downloads structured text audit records straight to your local system.
+## Quickstart
 
----
-
-## 🛠️ Tech Stack & Architecture
-* **Frontend UI:** Streamlit Framework
-* **AI Orchestration Engine:** Cohere API (ClientV2 (`command-a-03-2025`))
-* **Text Extraction Pipelines:** PyPDF2 & python-docx
-* **Data Validations:** Regular Expressions (`re`) & Pydantic structural parsing
-
----
-
-## ⚙️ How It Works (Local Setup)
-
-To test or run this pipeline locally on your machine, follow these steps:
+Follow these steps to run the app locally in a few minutes.
 
 ### 1. Clone the repository
+
 ```bash
-git clone [https://github.com/YOUR_USERNAME/AI-Job-Analyzer-Agent.git](https://github.com/YOUR_USERNAME/AI-Job-Analyzer-Agent.git)
+git clone https://github.com/MerlinSneha/AI-Job-Analyzer-Agent.git
 cd AI-Job-Analyzer-Agent
+```
+
+### 2. Create and activate a virtual environment (recommended)
+
+```bash
+python -m venv .venv
+# Windows
+.venv\Scripts\activate
+# macOS / Linux
+source .venv/bin/activate
+```
+
+### 3. Install dependencies
+
+Make sure you have Python 3.10+ installed, then run:
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Set your Cohere API key
+
+Create a `.env` file in the project root and add your key:
+
+```env
+COHERE_API_KEY=your_cohere_api_key_here
+```
+
+Or set it as an environment variable in your system / terminal.
+
+### 5. Run the Streamlit app
+
+```bash
+streamlit run Job_analyzer.py
+```
+
+Then open the local URL that Streamlit shows (usually http://localhost:8501) in your browser.[page:1]
+
+Upload a resume (PDF or DOCX), click **Analyze**, and review the readiness score, structural feedback, and downloadable report.
+
+---
+**Requirements**
+
+streamlit
+cohere
+pypdf2
+python-docx
+pydantic
+python-dotenv
+pandas
+---
+
+## Project highlights
+
+- **Problem**: Candidates often struggle to understand whether their resume is “ATS‑ready” and structured in a way HR teams expect. Manual review is slow and inconsistent.[page:1]
+- **Solution**: An AI agent that ingests resumes in multiple formats, evaluates key sections (summary, experience, skills, education, achievements), and outputs a readiness score with specific improvement suggestions.[page:1]
+- **Tech stack**:
+  - Frontend: Streamlit (interactive dashboard, file upload, color‑coded banners and metrics).[page:1]
+  - AI: Cohere Command model (`command-a-03-2025`) for structured evaluation and feedback.[page:1]
+  - Parsing: PyPDF2 & python‑docx for text extraction from PDF/DOCX resumes.[page:1]
+  - Data & validation: Pydantic for structured outputs and safe handling of LLM responses.[page:1]
+
+### Key features
+
+- Upload resumes in PDF or DOCX and automatically extract clean text.
+- AI‑generated “resume readiness” score with section‑wise commentary (missing sections, weak bullets, formatting issues).
+- Downloadable text report summarizing strengths, gaps, and prioritized action items.
+- Secure API key management via environment variables / `.env` file.
 ---
 
 **Sample Output: **
