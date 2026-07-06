@@ -1,0 +1,22 @@
+[SCORE]: 85
+
+[ERRORS & MISSING DETAILS]:
+
+- **Contact Details**: While contact details are present, they could be more clearly separated and formatted for better readability.  
+- **Summary**: The summary is detailed but could be more concise and focused on key achievements and skills.  
+- **Metrics-Driven Outcomes**: Some metrics are present (e.g., 50+ programs, 1,20,000 learners), but more specific, quantifiable outcomes could be added to strengthen impact.  
+- **Grammar and Narrative Errors**: Minor grammatical issues (e.g., inconsistent use of tenses, awkward phrasing like "1,20,000 learners" instead of "120,000 learners").  
+- **Professional Formatting**: Inconsistent use of bullet points, spacing, and section headers; lacks clear separation between sections.  
+- **Missing Elements**: No clear career objective or professional goal statement.  
+
+[FORMATTING & IMPROVEMENTS]:  
+- **Contact Details**: Move contact details to the top in a clear, separate section (e.g., Name | Email | Phone | LinkedIn).  
+- **Summary**: Condense the summary into 3-4 bullet points highlighting key skills, achievements, and career goals.  
+- **Metrics-Driven Outcomes**: Add more specific metrics (e.g., "% increase in efficiency," "cost savings") to quantify achievements.  
+- **Grammar and Narrative**: Standardize numerical formats (e.g., use commas for large numbers) and ensure consistent tense usage.  
+- **Professional Formatting**: Use consistent bullet styles, spacing, and section headers. Add clear section dividers for better readability.  
+- **Career Objective**: Include a brief career objective at the top to align the CV with specific job goals.  
+- **Skills Section**: Organize skills into subcategories (e.g., Technical Skills, Soft Skills) for clarity.  
+- **Achievements Section**: Highlight key achievements with bold or italics to make them stand out.  
+- **Education Section**: Add graduation dates for degrees and certifications.  
+- **Languages Section**: Combine with Additional Qualifications or move to the end for better flow.
