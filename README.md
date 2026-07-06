@@ -29,7 +29,7 @@ To test or run this pipeline locally on your machine, follow these steps:
 ```bash
 git clone [https://github.com/YOUR_USERNAME/AI-Job-Analyzer-Agent.git](https://github.com/YOUR_USERNAME/AI-Job-Analyzer-Agent.git)
 cd AI-Job-Analyzer-Agent
------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---
 
 **Sample Output: **
 The downloaded audit report of the resume
