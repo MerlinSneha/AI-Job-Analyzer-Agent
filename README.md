@@ -1,4 +1,4 @@
-# 💼 AI Job Analyzer Agent (Exercise 1)
+# 💼 AI Job Analyzer Agent
 
 AI Job Analyzer Agent is a Streamlit app that audits resumes for structure and impact using a large language model (Cohere). It extracts text from PDF/DOCX files, evaluates key sections, and generates a readiness score plus actionable feedback for candidates and HR teams.[page:1]
 
